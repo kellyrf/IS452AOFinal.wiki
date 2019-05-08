@@ -1,9 +1,11 @@
 Example Programming Proposal
 
-Workshop Title:
+**Workshop Title:**
 Introduction to Programming with Python - Choose Your Own Adventure Snek!
 
 Workshop Description (for advertisement):
+***
+
 Are you or do you know a teen interested in learning about programming, but not sure where to start? Get a crash course in the beginnings of programming with the programming language Python, create your own program with creative storytelling, and learn about community resources to continued programming education! Open to ages 13-17, minimal computer knowledge required (know how to install software and type).
 
 Workshop Length and capacity:
