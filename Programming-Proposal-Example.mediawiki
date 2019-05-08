@@ -8,7 +8,7 @@ Workshop Length and capacity: 6 hours, with one 30 minute break and one 10 minut
 
 Workshop purpose: The purpose of this introductory program is to serve the young adults in our small, semi-rural community. Many young people utilize the library’s computer lab area and teen lounge, and have expressed interest in learning how to code, but are unsure of how to take the first steps to do so. The workshop will thus serve the desire of the younger community to improve their computer knowledge and gain a skill that can serve them in their academics. The facilitator should follow this workshop with supplemental materials that connect attendees to community resources, so as to continue their programming education.
 
-Necessary Tools
+Necessary Tools:
 * Use of computer lab in library 
 * 25 computers with appropriate downloaded content for running Python (PyCharm and Anaconda files)
 * Projected screen, computer, and projector
@@ -20,7 +20,7 @@ Recommended Facilitator: Individual with an introductory or intermediate knowled
 
 Recommended Audience: Individuals with a novice familiarity of computer programs and functioning - must be able to define a CPU, program, program language, and type. Suggested age is 13+, with additions approved upon review of workshop facilitator.
 
-Itinerary
+Itinerary:
 * 10:00 AM - Introduction and discussion of workshop
 * 10:15 AM - Open up Python and discuss the basic shell use
 * 10:30 AM - Begin Coding and Instruction of print, for, variables, string elements
