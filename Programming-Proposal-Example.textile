@@ -41,14 +41,12 @@ Individuals with a novice familiarity of computer programs and functioning - mus
 Itinerary:
 * 10:00 AM - Introduction and discussion of workshop
 * 10:15 AM - Open up Python and discuss the basic shell use
-* 10:30 AM - Begin Coding and Instruction of print, for, variables, string elements
-* 11:30 AM
-
+* 10:30 AM - Begin Coding and Instruction of print, strings, variables and inputs
 * 12:15 PM - Lunch Break
-
-
-
-* 2:15 PM - Snack Break
-
-
-* 4:00 PM - Adjourn workshop
+* 12:45 PM - Return and prompt for questions
+* 1:00  PM - Instruction for if/else statements and functions
+* 2:15  PM - Snack Break
+* 2:30  PM - Program writing time with prompts throughout
+* 3:30  PM - Discuss completion, run program
+* 3:45  PM - Additional resources plug
+* 4:00  PM - Adjourn workshop
