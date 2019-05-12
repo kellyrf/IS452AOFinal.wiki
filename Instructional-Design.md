@@ -1,6 +1,6 @@
 Objectives:
 * Through the basic teachings of Python, create a short program to run through a “Choose Your Own Adventure” Story. 
-* Basics include - opening the shell, creating a program, print statements, strings, for loops, if/else statements, functions, input prompts, and output.
+* Basics include - opening the shell, creating a program, print statements, strings, if/else statements, functions, input prompts, and output.
 
 Instruction:
 1. Opening the shell
